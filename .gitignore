@@ -1,0 +1,21 @@
+```gitignore
+# Python Cache Files
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# VS Code Settings
+.vscode/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.log
+*.tmp
+```
